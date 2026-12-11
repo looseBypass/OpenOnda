@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="it"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onda</title>
+    <!-- Prima di qualunque CSS: il colore del tema scelto, cosi' all'avvio non c'e' il lampo bianco. -->
+    <script>
+      (function () {
+        var mode = 'dark';
+        var bases = { dark: '#050506', light: '#f4f4f6', oled: '#000000', midnight: '#070b16' };
+        try { mode = localStorage.getItem('onda-theme') || 'dark'; } catch (e) {}
+        if (!bases[mode]) mode = 'dark';
+        document.documentElement.dataset.theme = mode;
+        document.documentElement.style.background = bases[mode];
+        try { if (localStorage.getItem('onda-motion') === 'reduced') document.documentElement.dataset.motion = 'reduced'; } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin="" src="/assets/index-DJS-0Mfj.js"></script>
+    <link rel="stylesheet" crossorigin="" href="/assets/index-Cf7KfhRQ.css">
+  </head>
+  <body>
+    <div id="app"></div>
+
+  
+
+</body></html>
